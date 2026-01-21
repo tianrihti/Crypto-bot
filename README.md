@@ -19,4 +19,4 @@ A simple backtesting framework for crypto trading strategies using Python.
 
 ## Data Source
 
-This project fetches the latest Bitcoin price data directly from the [Binance API](https://binance.com).
+This project fetches the latest Bitcoin price data directly from the [Binance API](https://binance.com). The project is not finished yet
